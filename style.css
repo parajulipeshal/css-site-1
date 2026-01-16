@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#main-article {
+    margin: 20px;
+}
+
+#details-section {
+    background-color: #eee;
+    padding: 10px;
+}
+
+.card {
+    display: inline-block;
+    margin: 10px;
+    background-color: white;
+    padding: 5px;
+}
+
+
+#main-article figure:hover {
+    transform: scale(1.05);
+}
+
+img {
+    height: 200px;
+}
+
+#page-footer {
+    height: 100px;
+    background-color: #ddd;
+}

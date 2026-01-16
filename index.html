@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Site 1</title>
+
+    <style>
+        .highlight {
+            background-color: lightyellow;
+            padding: 5px;
+        }
+
+        img {
+            border: 3px solid blue;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="margin: 0; background-color: #f2f2f2;">
+
+    <header id="page-header">
+        <h1 style="color:red; text-align: center;">
+            This article is about Software Failure in past.
+        </h1>
+
+        <nav>
+            <aside>
+                <a style="font-size: medium;" href="./index.html">
+                    Click here to reload the page
+                </a>
+            </aside>
+        </nav>
+    </header>
+
+    <main>
+        <article id="main-article">
+            <h2 class="highlight">
+                <em>This is about Therac-25 radiation therapy machine software failure</em>
+            </h2>
+
+            <figure class="card">
+                <img src="./img/image.png" alt="this is image of machine">
+                <figcaption>Fig 1- This is the system of Therac-25.</figcaption>
+            </figure>
+
+            <figure class="card">
+                <img src="./img/therac25.jpg" alt="Image of the machine">
+                <figcaption>Fig 2- This is image of machine.</figcaption>
+            </figure>
+
+            <figure class="card">
+                <a
+                    href="https://temidjoy.medium.com/lessons-learned-from-the-therac-25-radiation-therapy-software-disaster-dc1c153c4d69">
+                    <img src="./img/readmore.png" alt="Image of desktop">
+                </a>
+                <figcaption>
+                    Click <strong><q>the image</q></strong> to read more about it.
+                </figcaption>
+            </figure>
+
+            <section id="details-section">
+                <h3>Key details of the incident...</h3>
+                <ol>
+                    <li>1980s: <mark>Therac-25</mark> widely used for cancer radiation therapy.</li>
+                    <li>Software bug caused lethal radiation overdoses.</li>
+                    <li>At least 6 patients injured and 3 deaths reported.</li>
+                </ol>
+            </section>
+
+            <h3>Main cause of the incident...</h3>
+            <ul>
+                <li>Software bug in the control system.</li>
+                <li>Removed mechanical safety interlocks.</li>
+                <li>Insufficient testing.</li>
+            </ul>
+        </article>
+    </main>
+
+    <footer id="page-footer">
+        <a href="https://en.wikipedia.org/wiki/Therac-25">Wikipedia</a>
+        <a href="https://ethicsunwrapped.utexas.edu/case-study/therac-25">MIT</a>
+
+        <pre style="background-color: brown; padding: 10px; color: rgb(53, 10, 10);">
+Thank you for reading.
+    </pre>
+    </footer>
+
+</body>
+</html>
